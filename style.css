@@ -1,0 +1,38 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/* .box::before {
+  content: "hello";
+  font-size: 30px;
+}
+.box::after {
+  content: "world";
+  margin-left: 10px;
+} */
+.box {
+  width: 400px;
+  height: 400px;
+  background-color: red;
+  margin-left: 100px;
+  border: 80px solid green;
+  padding: 10px;
+}
+/*inline level elements don't respect width and height properties*/
+/*block level elements respect and function width and height properties  */
+/*inline-block level elements respect width and height properties as block level elemment also respect inline elements that don't insert new line , they still stay same line*/
+span.test1 {
+  background-color: green;
+  font-size: 40px;
+  width: 500px;
+  display: inline-block;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+span.test2 {
+  background-color: blue;
+  width: 100px;
+  font-size: 30px;
+  color: white;
+}
